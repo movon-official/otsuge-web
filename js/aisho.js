@@ -31,7 +31,7 @@ function render(me, pt) {
 <p class="strong">3 つの占術のうち、いちばん響き合うのは<em>${esc(r.strongest)}</em>の見方です。</p>
 <div class="reads">${r.rows.map((x) => `<div class="read"><h3>${esc(x.method)}</h3><p class="basis">${esc(x.basis)}</p><p class="t">${esc(x.text)}</p></div>`).join('')}</div>
 <div class="tip"><h3>ふたりのコツ</h3><p>${esc(r.tip)}</p></div>
-<div class="say"><img src="${yoiro}" alt="フクロウの占い師ヨイロ" width="118" height="100"><div class="bubble"><p class="who">ヨイロ（おつげの占い師）</p><p>アプリでは、相手を招待する「ふたり相性」と、ふたりの関係を深く読む相性の鑑定書があります。</p></div></div>
+<div class="say"><img src="${yoiro}" alt="フクロウの占い師ホシミ" width="118" height="100"><div class="bubble"><p class="who">ホシミ（おつげの占い師）</p><p>アプリでは、相手を招待する「ふたり相性」と、ふたりの関係を深く読む相性の鑑定書があります。</p></div></div>
 <div class="act"><button class="btn out" type="button" id="again">別のふたりで見る</button></div>`;
 }
 
